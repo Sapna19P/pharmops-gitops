@@ -11,7 +11,7 @@ metadata:
 spec:
   ingressClassName: nginx
   rules:
-    - host: "<YOUR_ALB_HOSTNAME>"
+    - host: "a7d135cf4c52040c1ad6573ca1e136d9-1c4e25b9d5b24399.elb.us-east-1.amazonaws.com"
       http:
         paths:
           - path: /
